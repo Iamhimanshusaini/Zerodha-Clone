@@ -1,0 +1,47 @@
+.loginForm {
+    /* border: 1px solid red; */
+    padding: 10px 40px;
+}
+
+.loginForm input {
+    width: 65%;
+    height: 30px;
+    padding: 15px;
+    /* border: none; */
+    border: 2px solid blue;
+}
+
+.loginForm input::placeholder {
+    color: black;
+    font-size: 12px;
+    text-transform: capitalize;
+}
+
+.both-btn {
+    display: inline-block;
+    height: 40px;
+    border: 1px solid #c7baba;
+    border-radius: 25px;
+}
+
+
+
+.both-btn button {
+    height: 40px;
+    width: 120px;
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: 600;
+    border: none;
+    color: black;
+    background-color: transparent;
+    outline: none;
+    cursor: pointer;
+}
+
+.both-btn .active {
+    background-color: blue;
+    border-radius: 25px;
+    transition: all 0.3s;
+    outline: none;
+}
